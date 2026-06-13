@@ -1,0 +1,19 @@
+@baseUrl = https://8919-lab2-ansid-cgccbjhyd4bacah2.canadacentral-01.azurewebsites.net
+
+### Successful login
+POST {{baseUrl}}/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "password"
+}
+
+### Failed login
+POST {{baseUrl}}/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "wrong-password"
+}
